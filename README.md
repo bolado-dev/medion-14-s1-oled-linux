@@ -1,4 +1,8 @@
-# MEDION 14 S1 OLED — Linux fixes
+<p align="center">
+  <img src="docs/logo.svg" alt="" width="128">
+</p>
+
+<h1 align="center">MEDION 14 S1 OLED — Linux fixes</h1>
 
 Two hardware-specific fixes for the **MEDION 14 S1 OLED** laptop (board
 `NM14RPL`, a Tongfang/Clevo barebone) running Linux, built by reverse

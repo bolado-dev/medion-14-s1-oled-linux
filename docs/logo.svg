@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MEDION 14 S1 OLED Linux fixes">
+  <!-- A keycap with a charging bolt: the keyboard driver and the battery fix. -->
+  <rect width="512" height="512" rx="116" fill="#000"/>
+  <rect x="84" y="84" width="344" height="344" rx="76" fill="#5c5c5c"/>
+  <rect x="112" y="92" width="288" height="280" rx="56" fill="#fff"/>
+  <path d="M276 136 182 250h58l-14 80 104-120h-62z" fill="#000" stroke="#000" stroke-width="12" stroke-linejoin="round"/>
+</svg>
